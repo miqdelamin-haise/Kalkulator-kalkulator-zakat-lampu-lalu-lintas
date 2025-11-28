@@ -1,0 +1,69 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom right, #4b2cc6, #3b7fd3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+.kontainer{
+    text-align: center;
+    background: rgb(252, 250, 250);
+    padding: 2em;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px wheat;
+}
+.h2{
+    color: black;
+    margin-bottom: 1em;
+}
+.lampu-traffic{
+    background: #333;
+    width: 120px;
+    height: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgb(149, 143, 143);
+    margin: 0 auto;
+}
+.lampu{
+    width: 80px;
+    height: 80px;
+    margin: 15px auto;
+    border-radius: 50%;
+    opacity: 0.3;
+    transition: opacity 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.lampu.merah{
+    background: red;
+}
+.lampu.kuning{
+    background: yellow;
+}
+.lampu.hijau{
+    background: green;
+}
+.lampu.nyala{
+    opacity: 1;
+    box-shadow: 0 0 30px currentColor;
+    animation: berkedip 0.5s ease-in-out;
+}
+@keyframes berkedip{
+    0%, 100% {transform: scale(1);}
+    50% {transform: scale(1.1);}
+}
+.kontrol, .kontrol-manual{
+    margin: 1em 0;
+}
+.tombol{
+    margin: 5px;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+#status {
+    margin-top: 15px;
+    color: #333;
+}
